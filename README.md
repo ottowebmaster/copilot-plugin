@@ -11,7 +11,7 @@ Skills: `npx skills add ottowebmaster/copilot-plugin`
 
 The first time you use it, sign in to Otto in the browser. There is no API key in this repo.
 
-VS Code's OAuth guide also names `http://127.0.0.1:33418` and `https://vscode.dev/redirect`. Those are not allowlisted yet. See [SUBMISSIONS.md](https://github.com/ottowebmaster/otto/blob/main/SUBMISSIONS.md). The install badge itself does not need that allowlist.
+VS Code's OAuth guide also names `http://127.0.0.1:33418` and `https://vscode.dev/redirect`. Those are not allowlisted yet. The install badge itself does not need that allowlist.
 
 Hub: [ottowebmaster/otto](https://github.com/ottowebmaster/otto).
 
